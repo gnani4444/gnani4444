@@ -91,7 +91,7 @@ profile = {
 
 | Project | What I Built | Impact |
 |---------|-------------|--------|
-| **AI Decisioning Studio Deployments** | End-to-end rollout for 2 EMEA enterprise customers: data model design, use-case scoping, replacing rule-based campaigns with per-user model-selected messaging; holdout measurement | 10% revenue growth · $500K+ incremental revenue in 3 months |
+| **AI Decisioning Studio Deployments** | End-to-end rollout for 2 EMEA enterprise customers: data model design, use-case scoping, replacing rule-based campaigns with per-user model-selected messaging; holdout measurement | 10% revenue growth · $500K+ incremental revenue in 4 months |
 | **Agentic Knowledge System** | Agentic RAG layer unifying customer meeting transcripts, docs and decks: hybrid semantic + keyword retrieval, reranking, tool-calling agents for multi-step queries | One searchable intelligence store for the FDE team |
 
 `Braze AI Decisioning · Python · SQL · RAG · Vector DB · Reranking · LLM Tool Use · FastAPI · A/B & Holdout Testing`
